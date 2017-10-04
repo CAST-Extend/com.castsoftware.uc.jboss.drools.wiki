@@ -29,9 +29,7 @@ If installed on a fresh triplet, a unique Import Assessment Model is sufficient.
 # What results can you expect?
 
 New quality rules will be visible in CAST Dashboards.
-================ WIP below section need an update for the 11 QRs ===========================
-
-They are all contributing to Technical Criteria **"Secure Coding - Input Validation"**.
+They are contributing to 7 different Technical Criteria
 
 ## List of quality rules - per technical criteria
 
@@ -43,3 +41,27 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | ------------|:----------------------------------------------------|
 | 2978002     | DROOL: Avoid too many duplicated rules              |
 
+| 61006       | Documentation - Style Conformity                    | 
+| ------------|:----------------------------------------------------|
+| 2978004     | DROOL: Avoid rules with more than 20 lines of code  |
+
+| 61028       | Documentation - Volume of Comments                  | 
+| ------------|:----------------------------------------------------|
+| 2978006     | DROOL: Avoid undocumented rules                     |
+| 2978008     | DROOL: Avoid rules with low comment vs. code ratio  |
+
+| 61015       | Programming Practices - File Organization Conformity| 
+| ------------|:----------------------------------------------------|
+| 2978010     | DROOL: Avoid more than 50 rules in 1 rules file     |
+
+| 61024       | Programming Practices - Structuredness              | 
+| ------------|:----------------------------------------------------|
+| 2978024     | DROOL: Avoid using Globals inside the WHEN portion  |
+| 2978026     | DROOL: Do not use the FROM keyword                  |
+| 2978028     | DROOL: Avoid too many evals                         |
+| 2978030     | DROOL: Avoid conditional evals                      |
+| 2978032     | DROOL: Avoid too many OR statements                 |
+
+| 66069       | Programming Practices - Unexpected Behavior         | 
+| ------------|:----------------------------------------------------|
+| 2978034     | Avoid using logging inside the rules                |
