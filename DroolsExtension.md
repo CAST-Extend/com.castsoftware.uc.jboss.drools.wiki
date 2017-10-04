@@ -35,8 +35,8 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 
 ## List of quality rules - per technical criteria
 
-| 66062       | Secure Coding - Input Validation | 
-| ------------|:---------------------------------|
-| 2104820     | Avoid SQL injection vulnerabilities in PeopleCode ( CWE-89 ) |
-| 2104822     | Avoid XSS injection vulnerabilities in PeopleCode ( CWE-79 ) |
+| 61004       |: Architecture - OS and Platform Independence | 
+| ------------|:---------------------------------------------|
+| 2978000     | DROOL: Don’t load artifacts in the rule conditions  |
+
 
