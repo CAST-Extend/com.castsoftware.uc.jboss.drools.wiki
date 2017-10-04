@@ -38,6 +38,7 @@ They are all contributing to Technical Criteria **"Secure Coding - Input Validat
 | 61004       | Architecture - OS and Platform Independence         | 
 | ------------|:----------------------------------------------------|
 | 2978000     | DROOL: Don’t load artifacts in the rule conditions  |
+
 | 66009       | Architecture - Reuse                                | 
 | ------------|:----------------------------------------------------|
 | 2978002     | DROOL: Avoid too many duplicated rules              |
