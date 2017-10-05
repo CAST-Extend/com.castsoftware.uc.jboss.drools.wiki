@@ -8,6 +8,8 @@ When your Java application contains .drl files.
 
 This extension is compatible with all recent versions of JBoss Drools.
 As far as the .drl file format is preserved, this extension will work fine.
+Versions encountered in the field:
+* JBoss Drools 5.6.0
 
 # CAST AIP compatibility
 
