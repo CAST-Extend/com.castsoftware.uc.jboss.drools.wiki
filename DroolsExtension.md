@@ -1,5 +1,5 @@
 # Introduction
-This extension adds support, especially custom quality rules, for **JBoss Drools source code** delivered in the form of .drl files. 
+This extension adds support, especially custom quality rules, for **JBoss Drools source code** delivered in the form of **.drl files**. 
 
 # In what situation should you install this extension?
 When your Java application contains .drl files.
@@ -14,7 +14,8 @@ Versions encountered in the field:
 # CAST AIP compatibility
 
 This extension is compatible with all AIP versions from 8.0.0 to 8.2.6, and will be also in future versions.
-It rely on UA engine and MAv2 (metric assistant).
+It relies on UA engine and MAv2 (metric assistant).
+It not use yet Extension SDK.
 
 # Supported DBMS servers
 
@@ -35,6 +36,8 @@ If installed on a fresh triplet, a unique Import Assessment Model is sufficient.
 
 # Operation instructions
 
+## Source preparation and analysis configuration instructions
+
 Before each analysis, a **source preparation operation** is required to make the .drl file ready for UA parsing.
 * Extract the .drl files from the source code delivery : .drl files may be spread in multiple folders, along with Java source code.       
 * Copy the files in **input** folder of preprocessor.       
@@ -43,14 +46,31 @@ Before each analysis, a **source preparation operation** is required to make the
 * Add **manually an Analysis Unit**, of type Universal Analyzer, selecting **JBoss Drools language**.       
 * Select the root of DMT package files in Deploy folder.       
 
+## Analysis processing
+
 Analysis will be conducted as follow:       
 * The UA engine will run on the selected source code, and save JBoss Drools objects in the Analysis Service.
   * This task produces a log file, important to check.       
 * MAv2 (Metric Assistant) will decorated these objects with additional properties.       
   * This task produces a log file, important to check.       
 * At snapshot time, the framework will computed JBoss Drools quality rules for these object types.       
-  * This task writes record in mytriplet_local.dss_history table, important to check in case of issue.       
+  * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
 
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described above:
+  * Error should be fixed.
+  * Warning messages should be explained or fixed
+* Check Analysis Unit content
+  * Check at least that the Number of .drl files is equal with the DMT package content
+  * Check that you have a decent number of JBoss Drools rules
+  * WhenBlock, ThenBlock cannot be zero
+  * Global variable could be zero
+In case of mismatch, there is likely a parsing error.
+- Check that the source code in Deploy folder **has been preprocessed**.
+- Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
+- Adapt the LanguagePattern.xml regexp if needed.
 
 # What results can you expect?
 
