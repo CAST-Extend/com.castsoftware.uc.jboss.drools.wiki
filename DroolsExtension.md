@@ -4,6 +4,11 @@ This extension adds support, especially custom quality rules, for **JBoss Drools
 # In what situation should you install this extension?
 When your Java application contains .drl files.
 
+# JBoss Drools versions compatibility
+
+This extension is compatible with all recent versions of JBoss Drools.
+As far as the .drl file format is preserved, this extension will work fine.
+
 # CAST AIP compatibility
 
 This extension is compatible with all AIP versions from 8.0.0 to 8.2.6, and will be also in future versions.
@@ -65,3 +70,13 @@ They are contributing to 7 different Technical Criteria
 | 66069       | Programming Practices - Unexpected Behavior         | 
 | ------------|:----------------------------------------------------|
 | 2978034     | Avoid using logging inside the rules                |
+
+# Limitations and potential enhancements
+
+- integrate preprocessing with **automatic launch.bat** (.drl files inside a Java folder structure), or move the parsing to an **SDK extension** (instead of proprocessor + LanguagePattern.xml)
+- enhance Quality Rules **descriptions** (rational, scope, sample, ...)
+- Move Quality Rules from MAv2 to **SDK-computed properties**
+- Merge **other quality rules** from Martin L.' package (2011 for Pxx)
+- Add **Technical Sizes** (#JBoss Drools files, #JBoss Drools rules, #JBoss Drools global variables)
+- Add **links to Java objects** (package, imports, others ?)
+- Define a **custom functional size**, if this makes sense
