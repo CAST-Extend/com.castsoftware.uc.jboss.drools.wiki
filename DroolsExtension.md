@@ -36,20 +36,20 @@ If installed on a fresh triplet, a unique Import Assessment Model is sufficient.
 # Operation instructions
 
 Before each analysis, a **source preparation operation** is required to make the .drl file ready for UA parsing.
-Extract the .drl files from the source code delivery : .drl files may be spread in multiple folders, along with Java source code.
-Copy the files in **input** folder of preprocessor.
-Run preprocessor.
+Extract the .drl files from the source code delivery : .drl files may be spread in multiple folders, along with Java source code.       
+Copy the files in **input** folder of preprocessor.       
+Run preprocessor.       
 Select the **output** folder as part of a DMT package (existing or new package), of type **Files on you file system**.
-Add **manually an Analysis Unit**, of type Universal Analyzer, selecting **JBoss Drools language**.
-Select the root of DMT package files in Deploy folder.
+Add **manually an Analysis Unit**, of type Universal Analyzer, selecting **JBoss Drools language**.       
+Select the root of DMT package files in Deploy folder.       
 
-Analysis will be conducted as follow:
+Analysis will be conducted as follow:       
 The UA engine will run on the selected source code, and save JBoss Drools objects in the Analysis Service.
-   This task produces a log file, important to check.
-MAv2 (Metric Assistant) will decorated these objects with additional properties.
-   This task produces a log file, important to check.
-At snapshot time, the framework will computed JBoss Drools quality rules for these object types.
-   This task writes record in mytriplet_local.dss_history table, important to check in case of issue.
+   This task produces a log file, important to check.       
+MAv2 (Metric Assistant) will decorated these objects with additional properties.       
+   This task produces a log file, important to check.       
+At snapshot time, the framework will computed JBoss Drools quality rules for these object types.       
+   This task writes record in mytriplet_local.dss_history table, important to check in case of issue.       
 
 
 # What results can you expect?
