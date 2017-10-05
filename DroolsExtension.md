@@ -45,11 +45,11 @@ Before each analysis, a **source preparation operation** is required to make the
 
 Analysis will be conducted as follow:       
 * The UA engine will run on the selected source code, and save JBoss Drools objects in the Analysis Service.
-** This task produces a log file, important to check.       
+ * This task produces a log file, important to check.       
 * MAv2 (Metric Assistant) will decorated these objects with additional properties.       
-** This task produces a log file, important to check.       
+ * This task produces a log file, important to check.       
 * At snapshot time, the framework will computed JBoss Drools quality rules for these object types.       
-** This task writes record in mytriplet_local.dss_history table, important to check in case of issue.       
+ * This task writes record in mytriplet_local.dss_history table, important to check in case of issue.       
 
 
 # What results can you expect?
