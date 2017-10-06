@@ -64,7 +64,7 @@ As for any analysis, the following checks must be performed in order to ensure c
   * Warning messages should be explained or fixed        
 Following 2 Warning are harmless (and expected): you should ignore them         
 > Warning	MODULMSG ; Job execution	An unnamed object of type 'DROOLSWhenClause' has been detected         
-> Warning	MODULMSG ; Job execution	An unnamed object of type 'DROOLSWhenClause' has been detected
+> Warning	MODULMSG ; Job execution	An unnamed object of type 'DROOLSThenClause' has been detected
 
 * Check Analysis Unit content
   * Check at least that the Number of .drl files is equal with the DMT package content
