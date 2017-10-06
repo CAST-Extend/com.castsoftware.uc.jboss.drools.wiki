@@ -62,6 +62,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described above:
   * Error should be fixed.
   * Warning messages should be explained or fixed
+Following 2 Warning are harmless (and expected): you should ignore them
+Warning	MODULMSG ; Job execution	An unnamed object of type 'DROOLSWhenClause' has been detected
+Warning	MODULMSG ; Job execution	An unnamed object of type 'DROOLSWhenClause' has been detected
+
 * Check Analysis Unit content
   * Check at least that the Number of .drl files is equal with the DMT package content
   * Check that you have a decent number of JBoss Drools rules
@@ -98,7 +102,7 @@ They are contributing to 7 different Technical Criteria as follow:
 
 | 61015       | Programming Practices - File Organization Conformity| 
 | ------------|:----------------------------------------------------|
-| 2978010     | DROOL: Avoid more than 50 rules in 1 rules file     |
+| 2978010     | DROOL: Avoid more than 5 rules in 1 DRL file     |
 
 | 61024       | Programming Practices - Structuredness              | 
 | ------------|:----------------------------------------------------|
@@ -111,6 +115,12 @@ They are contributing to 7 different Technical Criteria as follow:
 | 66069       | Programming Practices - Unexpected Behavior         | 
 | ------------|:----------------------------------------------------|
 | 2978034     | Avoid using logging inside the rules                |
+
+# Known issues
+
+quality rules are computed at low level (DROOLSRULE level, or DROOLSWhenClause / DROOLSThenClause), whereas the scope is 1000007;"sourceFile";"File which contains source code".        
+
+
 
 # Limitations and potential enhancements
 
