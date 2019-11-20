@@ -134,3 +134,14 @@ quality rules are computed at low level (DROOLSRULE level, or DROOLSWhenClause /
 - Add **Technical Sizes** (#JBoss Drools files, #JBoss Drools rules, #JBoss Drools global variables)
 - Add **links to Java objects** (package, imports, others ?)
 - Define a **custom functional size**, if this makes sense
+
+
+## Release Notes
+
+## Version 1.0.1 Release Notes
+* Initial publication, after several private tests
+* Packaging of legacy version with 11 quality rules from ACME project (UK)
+
+## Version 1.0.2 Release Notes
+* Fix in SQL procedure diag_drl_doc002 for QR “DROOL: Avoid undocumented rules” - ticket 20253     
+   This fix eliminates false-positives for that quality rule.     
